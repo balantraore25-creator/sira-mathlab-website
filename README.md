@@ -150,3 +150,5 @@ Autres points : `PAYMENT_METHODS` (frontend) doit correspondre aux moyens de pai
 - [ ] Sauvegarde nocturne planifiée ET restauration testée
 - [ ] Pare-feu : seuls 22, 80 et 443 ouverts
 - [ ] Mises à jour de sécurité du serveur et des images (`docker compose pull && build --pull`)
+#   s i r a - m a t h l a b - w e b s i t e  
+ 
